@@ -1,0 +1,20 @@
+/* Shared type roles: navigation 14px, labels/help 13px, metadata 12px.
+   Keep diagram labels and musical notation under their own layout rules. */
+:root{--type-body:16px;--type-ui:14px;--type-label:13px;--type-meta:12px;--type-panel:22px}
+.product-menu,.language-trigger{font-size:var(--type-ui)}
+.language-popover .language-option{font-size:15px}
+.language-code{font-size:var(--type-meta)}
+.shell-picker>button,.instrument-popover button{font-size:var(--type-ui)}
+.eyebrow,.summary-heading,.top-status{font-size:var(--type-meta)}
+.fineprint,.small,.field-hint,.meter-help,.legend,.summary-note p,.toggle-row p{font-size:var(--type-label);line-height:1.5}
+
+body{font-size:var(--type-body)}
+h2{font-size:var(--type-panel)}
+.field>label,.label-row label,.advanced-row label,.fan-field label{font-size:var(--type-label);line-height:1.45}
+input[type=text],input[type=number],input[type=search],input[type=date],select,textarea{font-size:var(--type-body)}
+.btn,.btn.sm,.chip,.seg button,.help-link,.pill{font-size:var(--type-ui)}
+.btn.sm{min-height:36px;height:auto}
+.summary>p,.summary-stats span,.summary-stats small,.now-list dt,.now-list dd,.guitar-info small,.cal-foot,.source-row td,.source-row a,.row-error{font-size:var(--type-label)}
+.step,.mini-tag,.cal-dow{font-size:var(--type-meta)}
+.modal label,.dialog label{font-size:var(--type-label)}
+@media(max-width:600px){.string-table select,.string-table input[type=number]{font-size:16px}.chip{font-size:13px}}
