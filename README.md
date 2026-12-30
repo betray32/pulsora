@@ -25,3 +25,7 @@ There is nothing to install. Open `index.html` in a browser.
 ## More tools
 
 Pulsora belongs to a family of tools for musicians, together with [Tensora](https://github.com/betray32/TensoraSimpleHtml) for string tension and [Fretlog](https://github.com/betray32/fretlog-web) for guitar setups.
+
+## License
+
+Released under the [MIT License](LICENSE).
